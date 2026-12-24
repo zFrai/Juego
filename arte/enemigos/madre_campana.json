@@ -1,0 +1,79 @@
+{
+ "celda": 384,
+ "apoyo": [
+  192,
+  336
+ ],
+ "animaciones": {
+  "quieto_der": {
+   "fila": 0,
+   "fotogramas": 2,
+   "fps": 2
+  },
+  "quieto_izq": {
+   "fila": 1,
+   "fotogramas": 2,
+   "fps": 2
+  },
+  "quieto_abajo": {
+   "fila": 2,
+   "fotogramas": 2,
+   "fps": 2
+  },
+  "quieto_arriba": {
+   "fila": 3,
+   "fotogramas": 2,
+   "fps": 2
+  },
+  "andar_der": {
+   "fila": 4,
+   "fotogramas": 4,
+   "fps": 6
+  },
+  "andar_izq": {
+   "fila": 5,
+   "fotogramas": 4,
+   "fps": 6
+  },
+  "andar_arriba": {
+   "fila": 6,
+   "fotogramas": 4,
+   "fps": 6
+  },
+  "andar_abajo": {
+   "fila": 7,
+   "fotogramas": 4,
+   "fps": 6
+  },
+  "atacar_der": {
+   "fila": 8,
+   "fotogramas": 5,
+   "fps": 8
+  },
+  "atacar_izq": {
+   "fila": 9,
+   "fotogramas": 5,
+   "fps": 8
+  },
+  "bloquear_der": {
+   "fila": 10,
+   "fotogramas": 2,
+   "fps": 3
+  },
+  "bloquear_izq": {
+   "fila": 11,
+   "fotogramas": 2,
+   "fps": 3
+  },
+  "campanada_der": {
+   "fila": 12,
+   "fotogramas": 5,
+   "fps": 12
+  },
+  "campanada_izq": {
+   "fila": 13,
+   "fotogramas": 5,
+   "fps": 12
+  }
+ }
+}

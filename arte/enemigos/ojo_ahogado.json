@@ -1,0 +1,104 @@
+{
+ "celda": 384,
+ "apoyo": [
+  192,
+  336
+ ],
+ "animaciones": {
+  "quieto_der": {
+   "fila": 0,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "quieto_izq": {
+   "fila": 1,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "quieto_abajo": {
+   "fila": 2,
+   "fotogramas": 12,
+   "fps": 5
+  },
+  "andar_der": {
+   "fila": 3,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "andar_izq": {
+   "fila": 4,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "atacar_der": {
+   "fila": 5,
+   "fotogramas": 5,
+   "fps": 8
+  },
+  "atacar_izq": {
+   "fila": 6,
+   "fotogramas": 5,
+   "fps": 8
+  },
+  "bloquear_der": {
+   "fila": 7,
+   "fotogramas": 2,
+   "fps": 3
+  },
+  "bloquear_izq": {
+   "fila": 8,
+   "fotogramas": 2,
+   "fps": 3
+  },
+  "herido_der": {
+   "fila": 9,
+   "fotogramas": 3,
+   "fps": 10
+  },
+  "morir_der": {
+   "fila": 10,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "dormido": {
+   "fila": 11,
+   "fotogramas": 4,
+   "fps": 3
+  },
+  "despertar": {
+   "fila": 12,
+   "fotogramas": 5,
+   "fps": 6
+  },
+  "mirar_der": {
+   "fila": 13,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "mirar_izq": {
+   "fila": 14,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "mirar_arriba": {
+   "fila": 15,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "mirar_abajo": {
+   "fila": 16,
+   "fotogramas": 4,
+   "fps": 4
+  },
+  "rayo_abajo": {
+   "fila": 17,
+   "fotogramas": 6,
+   "fps": 10
+  },
+  "aturdido": {
+   "fila": 18,
+   "fotogramas": 2,
+   "fps": 3
+  }
+ }
+}
